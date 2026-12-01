@@ -81,13 +81,9 @@ This was a group project carried out as part of our B.Tech curriculum at **Guru 
 Our work has been accepted at a reputed international conference:
 
 > **"GA-DFS: A Genetic Algorithm-Aided Deep Feature Selection Framework for Chest X-Ray Disease Classification"**  
-> Presented at **ICDAM 2025** (to be published in proceedings)
+> Presented & Published at **ICDAM 2025**
 
-📌 [Link to paper or conference site](#)
-
----
-
-## 🚀 How to Run
+📌 [Link to paper or conference site (DOI)](#https://doi.org/10.1007/978-3-032-03740-4_18)
 
 Install dependencies
 Run a model (example: DenseNet + GA)
